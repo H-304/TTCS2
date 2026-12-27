@@ -10,7 +10,7 @@
 ## Video demo và báo cáo
 
 - **Video demo sản phẩm trên FPGA:** [Google Drive](LINK_VIDEO)
-- **Báo cáo Thực tập cơ sở 2 (PDF):** [Bao_cao_TTCS2.pdf](Bao_cao_TTCS2/Bao_cao_TTCS2.pdf)
+- **Báo cáo Thực tập cơ sở 2 (PDF):** [Bao_cao_TTCS2.pdf](Bao_cao_TTCS2/Đồng Thị Hiền_DT070216.pdf)
 
 ## Thông số kỹ thuật chính
 
