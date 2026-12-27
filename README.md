@@ -39,8 +39,7 @@
 │   │   └── new/          # Mã nguồn VHDL RTL
 │   └── sim_1/
 │       └── new/          # Mã nguồn Testbench
-├── docs/
-│   └── Bao_cao_TTCS2.pdf # Báo cáo Thực tập cơ sở 2
+├──  Bao_cao_TTCS2.pdf # Báo cáo Thực tập cơ sở 2
 └── README.md
 ```
 
